@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.alignmentapps/mcp-watch",
+  "title": "MCP Watch",
+  "description": "Inspect remote MCP server health, tool-schema drift, and prompt-injection changes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://alignmentapps.com/products/mcp-watch/",
+  "icons": [
+    {
+      "src": "https://alignmentapps.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://alignmentapps.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alignmentapps.com/mcp/mcp-watch",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your AlignmentApps API key (create free at https://alignmentapps.com/account/)",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "description": "Your AlignmentApps API key from https://alignmentapps.com/account/",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
